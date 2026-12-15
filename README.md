@@ -2,7 +2,7 @@
 
 **Play together, grow together, no matter the distance.**
 
-Little Together is a cooperative multiplayer garden for families who live far apart. A three-year-old in Taipei and an aunt in Seattle join the same garden from their own devices, plant seeds, water sprouts, and watch flowers bloom on both screens at once. When the time zones don't line up, the garden waits: one person plants in the morning, the other waters it that evening, and the next visit opens with a little "someone helped your garden grow" celebration.
+Little Together is a cooperative multiplayer garden for families who live far apart. A three-year-old in Taipei and an aunt in Seattle join the same garden from their own devices, plant seeds, water sprouts, and watch flowers bloom on both screens at once. When the time zones don't line up, the garden waits: one person plants in the morning, the other waters it that evening, and the next visit opens with a little "someone helped your garden grow" celebration. 
 
 No accounts, no typing, no losing. Large tap targets, picture cues instead of instructions, and gentle animations make it playable by a pre-reader with an adult nearby.
 
